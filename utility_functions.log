@@ -1,0 +1,16 @@
+2025-10-01 17:56:31.226652: функция average_grade_of_student
+Аргументы: args=([<__main__.Student object at 0x000002322BE36030>, <__main__.Student object at 0x000002322BE37050>], 'Python'), kwargs={}
+Результат: 9.5
+--------------------------------------------------
+2025-10-01 17:56:31.226652: функция average_grade_of_lecturer
+Аргументы: args=([<__main__.Lecturer object at 0x000002322BE37020>, <__main__.Lecturer object at 0x000002322BE370B0>], 'Python'), kwargs={}
+Результат: 10.0
+--------------------------------------------------
+2025-10-01 17:56:31.226652: функция average_grade_of_student
+Аргументы: args=([<__main__.Student object at 0x000002322BE36030>, <__main__.Student object at 0x000002322BE37050>], 'Java'), kwargs={}
+Результат: 8.0
+--------------------------------------------------
+2025-10-01 17:56:31.226652: функция average_grade_of_lecturer
+Аргументы: args=([<__main__.Lecturer object at 0x000002322BE37020>, <__main__.Lecturer object at 0x000002322BE370B0>], 'Java'), kwargs={}
+Результат: 9.0
+--------------------------------------------------
